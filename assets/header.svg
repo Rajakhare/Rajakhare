@@ -1,0 +1,51 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Raj Akhare - Software Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#070A0F"/>
+    </linearGradient>
+    <radialGradient id="accent-glow" cx="82%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring-grad" x1="780" y1="30" x2="1140" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#30363D" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="14" fill="url(#bg-grad)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#accent-glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="13.5" stroke="#30363D"/>
+
+  <!-- Subtle engineering grid accent on right -->
+  <g opacity="0.9">
+    <circle cx="980" cy="150" r="132" stroke="#30363D" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="980" cy="150" r="98" stroke="url(#ring-grad)" stroke-width="1.25"/>
+    <circle cx="980" cy="150" r="64" stroke="#58A6FF" stroke-opacity="0.3" stroke-width="1.25"/>
+    <circle cx="980" cy="150" r="34" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <!-- Minimal code bracket illustration -->
+    <path d="M971 141L962 150L971 159" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M989 141L998 150L989 159" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M983 139L977 161" stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Orbit nodes -->
+    <circle cx="882" cy="150" r="3.5" fill="#58A6FF"/>
+    <circle cx="1044" cy="150" r="3" fill="#3FB950"/>
+    <circle cx="980" cy="52" r="2.5" fill="#58A6FF" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Left-aligned editorial typography -->
+  <text x="64" y="68" fill="#58A6FF" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">DEVELOPER PROFILE / 2026</text>
+
+  <text x="64" y="128" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.8">Raj Akhare</text>
+
+  <text x="64" y="166" fill="#C9D1D9" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="22" font-weight="500">Software Engineer</text>
+
+  <text x="64" y="200" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="400">Backend systems. Modern web applications.</text>
+
+  <!-- Status indicator pill -->
+  <rect x="64" y="226" width="298" height="34" rx="17" fill="#161B22" stroke="#30363D"/>
+  <circle cx="84" cy="243" r="4.5" fill="#3FB950"/>
+  <text x="98" y="248" fill="#C9D1D9" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="500">Currently building with Python &amp; FastAPI</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="584" height="92" viewBox="0 0 584 92" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LinkedIn - Professional network">
+  <rect x="0.5" y="0.5" width="583" height="91" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="20" y="22" width="48" height="48" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <!-- Official LinkedIn icon -->
+  <path d="M36.3 39.2H32.6V51.1H36.3V39.2ZM34.45 33.3C33.25 33.3 32.3 34.25 32.3 35.45C32.3 36.65 33.25 37.6 34.45 37.6C35.65 37.6 36.6 36.65 36.6 35.45C36.6 34.25 35.65 33.3 34.45 33.3ZM53.5 44.3C53.5 40.9 51.65 38.9 48.6 38.9C46.5 38.9 45.2 40.05 44.65 40.95V39.2H41.1C41.15 40.25 41.1 51.1 41.1 51.1H44.8V44.45C44.8 44.08 44.83 43.71 44.94 43.45C45.24 42.71 45.92 41.94 47.07 41.94C48.57 41.94 49.25 43.08 49.25 44.75V51.1H52.95V44.3H53.5Z" fill="#58A6FF"/>
+
+  <text x="84" y="42" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600">LinkedIn</text>
+  <text x="84" y="63" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" font-weight="400">Professional network</text>
+
+  <!-- Subtle external-link arrow -->
+  <path d="M544 40H554V50" stroke="#8B949E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M554 40L541 53" stroke="#8B949E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

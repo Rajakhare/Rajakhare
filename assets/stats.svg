@@ -1,0 +1,50 @@
+<svg width="1200" height="236" viewBox="0 0 1200 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Overview for Rajakhare">
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="640" y="114" width="500" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="235" rx="12" fill="#161B22" stroke="#30363D"/>
+
+  <!-- Left panel: Repository metrics -->
+  <text x="36" y="40" fill="#58A6FF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">GITHUB METRICS</text>
+  <text x="36" y="68" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Public Activity Summary</text>
+
+  <g transform="translate(36, 94)">
+    <rect x="0" y="0" width="124" height="84" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="16" y="36" fill="#F0F6FC" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700">27</text>
+    <text x="16" y="62" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Repositories</text>
+
+    <rect x="138" y="0" width="124" height="84" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="154" y="36" fill="#F0F6FC" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700">0</text>
+    <text x="154" y="62" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Total Stars</text>
+
+    <rect x="276" y="0" width="124" height="84" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="292" y="36" fill="#F0F6FC" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700">0</text>
+    <text x="292" y="62" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Forks</text>
+
+    <rect x="414" y="0" width="124" height="84" rx="8" fill="#0D1117" stroke="#30363D"/>
+    <text x="430" y="36" fill="#F0F6FC" font-family="'JetBrains Mono', monospace" font-size="24" font-weight="700">1</text>
+    <text x="430" y="62" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="12">Followers</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="604" y1="28" x2="604" y2="208" stroke="#30363D"/>
+
+  <!-- Right panel: Primary languages -->
+  <text x="640" y="40" fill="#58A6FF" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.6">LANGUAGE DISTRIBUTION</text>
+  <text x="640" y="68" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="600">Primary Languages Across Public Repos</text>
+
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="640.0" y="114" width="263.0" height="10" fill="#F1E05A"/>
+    <rect x="903.0" y="114" width="131.5" height="10" fill="#3572A5"/>
+    <rect x="1034.5" y="114" width="105.5" height="10" fill="#E34C26"/>
+  </g>
+
+  <circle cx="645" cy="148" r="4.5" fill="#F1E05A"/><text x="658" y="152" fill="#C9D1D9" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">JavaScript</text><text x="780" y="152" fill="#8B949E" font-family="'JetBrains Mono', monospace" font-size="12.5" text-anchor="end">52.6%</text>
+  <circle cx="885" cy="148" r="4.5" fill="#3572A5"/><text x="898" y="152" fill="#C9D1D9" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">Python</text><text x="1020" y="152" fill="#8B949E" font-family="'JetBrains Mono', monospace" font-size="12.5" text-anchor="end">26.3%</text>
+  <circle cx="645" cy="174" r="4.5" fill="#E34C26"/><text x="658" y="178" fill="#C9D1D9" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="13">HTML</text><text x="780" y="178" fill="#8B949E" font-family="'JetBrains Mono', monospace" font-size="12.5" text-anchor="end">21.1%</text>
+
+  <text x="1164" y="214" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, sans-serif" font-size="11" text-anchor="end">Updated 2026-12-06</text>
+</svg>

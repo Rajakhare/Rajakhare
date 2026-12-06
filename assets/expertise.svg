@@ -1,0 +1,41 @@
+<svg width="1200" height="276" viewBox="0 0 1200 276" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Expertise">
+  <!-- Card 1: Backend Development -->
+  <rect x="0.5" y="0.5" width="587" height="126" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="24" y="28" width="44" height="44" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <!-- Lucide-inspired Server icon -->
+  <rect x="36" y="38" width="20" height="8" rx="2" stroke="#58A6FF" stroke-width="1.8"/>
+  <rect x="36" y="50" width="20" height="8" rx="2" stroke="#58A6FF" stroke-width="1.8"/>
+  <circle cx="40" cy="42" r="1" fill="#58A6FF"/>
+  <circle cx="40" cy="54" r="1" fill="#58A6FF"/>
+  <text x="86" y="48" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">Backend Development</text>
+  <text x="86" y="74" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">REST APIs &amp; business logic</text>
+
+  <!-- Card 2: Authentication -->
+  <rect x="612.5" y="0.5" width="587" height="126" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="636" y="28" width="44" height="44" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <!-- Lucide-inspired Shield Check icon -->
+  <path d="M658 38L648 42.5V49.5C648 55.5 652.3 60.8 658 62.5C663.7 60.8 668 55.5 668 49.5V42.5L658 38Z" stroke="#58A6FF" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M654 50L657 53L662.5 47" stroke="#58A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="698" y="48" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">Authentication</text>
+  <text x="698" y="74" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">JWT, OAuth &amp; RBAC</text>
+
+  <!-- Card 3: Database Engineering -->
+  <rect x="0.5" y="149.5" width="587" height="126" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="24" y="177" width="44" height="44" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <!-- Lucide-inspired Database icon -->
+  <ellipse cx="46" cy="191" rx="9" ry="3.5" stroke="#58A6FF" stroke-width="1.8"/>
+  <path d="M37 191V205C37 206.9 41 208.5 46 208.5C51 208.5 55 206.9 55 205V191" stroke="#58A6FF" stroke-width="1.8"/>
+  <path d="M37 198C37 199.9 41 201.5 46 201.5C51 201.5 55 199.9 55 198" stroke="#58A6FF" stroke-width="1.8"/>
+  <text x="86" y="197" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">Database Engineering</text>
+  <text x="86" y="223" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">Schema design &amp; ORM</text>
+
+  <!-- Card 4: Full Stack Development -->
+  <rect x="612.5" y="149.5" width="587" height="126" rx="12" fill="#161B22" stroke="#30363D"/>
+  <rect x="636" y="177" width="44" height="44" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <!-- Lucide-inspired Layers icon -->
+  <path d="M658 188L647 193.5L658 199L669 193.5L658 188Z" stroke="#58A6FF" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M647 199L658 204.5L669 199" stroke="#58A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M647 204.5L658 210L669 204.5" stroke="#58A6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="698" y="197" fill="#F0F6FC" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="600">Full Stack Development</text>
+  <text x="698" y="223" fill="#8B949E" font-family="'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14" font-weight="400">End-to-end applications</text>
+</svg>
